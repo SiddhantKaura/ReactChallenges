@@ -1,0 +1,5 @@
+/node_modules
+AGENTS.md
+CLAUDE.md
+*.d.ts
+.DS_Store
